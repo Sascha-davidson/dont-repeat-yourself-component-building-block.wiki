@@ -1,0 +1,1 @@
+In deze opdracht heb ik een Interactieve component gemaakt die goed toegankelijk is.

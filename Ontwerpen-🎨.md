@@ -1,2 +1,1 @@
-## 
-test
+Ik heb in de analyse face een morfologische chard gemaakt, deze chard heeft mij geholpen om een goeden keuze te maken wat voor design ik wil gaan maken voor de verschillende state van mijn ontwerp. Nu heeft mijn ontwerp niet echt een validated & invalidated state omdat het optioneel of omdat de content vragen zijn voor in de `text input`, iets zoals een naam of land kan ik niet controleren of het accuraat is en kloppend.

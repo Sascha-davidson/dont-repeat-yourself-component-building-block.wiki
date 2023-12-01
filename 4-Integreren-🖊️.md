@@ -1,0 +1,1 @@
+Ik heb het makkelijk gehad bij de integratie. Het is mijn repo ([dont-repeat-yourself-component-library](https://github.com/Sascha-davidson/dont-repeat-yourself-component-library)) er stond nog niets in zo ik kon mijn repo er meteen in plaatsen.
